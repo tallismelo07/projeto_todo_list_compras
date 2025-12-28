@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Todo List Compras</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Lista de Compras</h1>
+
+        <form id="todo-form">
+            <input type="text" id="product-input" placeholder="Digite o produto" autocomplete="off" required>
+            <button type="submit" id="add-btn">Adicionar</button>
+            <button type="button" id="cancel-edit-btn" class="hidden">Cancelar</button>
+        </form>
+
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
